@@ -40,10 +40,14 @@ venv.bak/
 
 # Scraped data
 *.json
+!*example*.json
+!*config.example*.json
 *.csv
 *.pdf
 downloads/
 cnmv_knowledge_base/
+cnmv_downloads/
+example_downloads/
 
 # Logs
 *.log

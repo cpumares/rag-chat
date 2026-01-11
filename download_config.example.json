@@ -1,0 +1,54 @@
+{
+  "download_jobs": [
+    {
+      "name": "Banco Santander 2025",
+      "entity": "Banco Santander",
+      "year": 2025,
+      "filing_type": null,
+      "max_downloads": null,
+      "enabled": true
+    },
+    {
+      "name": "BBVA Recent Filings",
+      "entity": "BBVA",
+      "days": 90,
+      "filing_type": null,
+      "max_downloads": 50,
+      "enabled": true
+    },
+    {
+      "name": "Telefonica Relevant Events",
+      "entity": "Telefonica",
+      "start_date": "2025-01-01",
+      "end_date": "2025-12-31",
+      "filing_type": "Hecho Relevante",
+      "max_downloads": null,
+      "enabled": false
+    },
+    {
+      "name": "All IBEX 35 Q1 2025",
+      "entities": [
+        "Banco Santander",
+        "BBVA",
+        "Telefonica",
+        "Iberdrola",
+        "Repsol",
+        "Inditex",
+        "CaixaBank"
+      ],
+      "start_date": "2025-01-01",
+      "end_date": "2025-03-31",
+      "filing_type": null,
+      "max_downloads": 20,
+      "enabled": false
+    }
+  ],
+  "settings": {
+    "output_directory": "cnmv_downloads",
+    "rate_limit": 5.0,
+    "max_retries": 3,
+    "organize_by_entity": true,
+    "organize_by_year": false,
+    "organize_by_type": false
+  }
+}
