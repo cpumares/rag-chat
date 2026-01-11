@@ -1,0 +1,20 @@
+# CNMV Web Scraper Dependencies
+
+# Core web scraping libraries
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+
+# For handling more complex JavaScript-rendered pages (optional)
+selenium>=4.15.0
+playwright>=1.40.0
+
+# Data handling and export
+pandas>=2.1.0
+
+# PDF processing (for extracting text from downloaded PDFs)
+pypdf2>=3.0.0
+pdfplumber>=0.10.0
+
+# Utilities
+python-dateutil>=2.8.0
